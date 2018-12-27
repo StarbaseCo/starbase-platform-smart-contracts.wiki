@@ -1,7 +1,7 @@
 # Whitelist [STAGING]
 ### (Last Updated: December 21 2018)
 
-Address: [0xd70A7A39EFB10cfE34FD79Ea8c06BdB1974C8828](https://rinkeby.etherscan.io/address/0xd70A7A39EFB10cfE34FD79Ea8c06BdB1974C8828)
+Address: [0xc99e045afdeb86ba44c153cf4498a3fada0bc6d6](https://rinkeby.etherscan.io/address/0xc99e045afdeb86ba44c153cf4498a3fada0bc6d6)
 
 
 ***
