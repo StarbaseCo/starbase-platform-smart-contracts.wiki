@@ -1,5 +1,5 @@
 # Whitelist [STAGING]
-### (Last Updated: December 21 2018)
+### (Last Updated: January 15 2018)
 
 Address: [0xc99e045afdeb86ba44c153cf4498a3fada0bc6d6](https://rinkeby.etherscan.io/address/0xc99e045afdeb86ba44c153cf4498a3fada0bc6d6)
 
@@ -7,22 +7,22 @@ Address: [0xc99e045afdeb86ba44c153cf4498a3fada0bc6d6](https://rinkeby.etherscan.
 ***
 
 # StarToken [STAGING]
-### (Last Updated: December 21 2018)
+### (Last Updated: January 15 2018)
 
 Address: [0xd70a7a39efb10cfe34fd79ea8c06bdb1974c8828](https://rinkeby.etherscan.io/address/0xd70a7a39efb10cfe34fd79ea8c06bdb1974c8828)
 
 ***
 
 # TokenSale [STAGING]
-### (Last Updated: December 21 2018)
+### (Last Updated: January 15 2018)
 
-Address: [0x4fba463c26fbedd4236f08e089857aca7d2ab2db ](https://rinkeby.etherscan.io/address/0x4fba463c26fbedd4236f08e089857aca7d2ab2db )
+Address: [0xbbe57cb5a9e7b9e8f430aba7c447934503d15025](https://rinkeby.etherscan.io/address/0xbbe57cb5a9e7b9e8f430aba7c447934503d15025 )
 
 ***
 
 # TokenSaleCloneFactory [STAGING]
-### (Last Updated: December 21 2018)
+### (Last Updated: January 15 2018)
 
-Address: [0xa8e358bca8d85dfe2f78ef1c2ab0e6771e7821ee](https://rinkeby.etherscan.io/address/0xa8e358bca8d85dfe2f78ef1c2ab0e6771e7821ee)
+Address: [0x36b93f45be850658fe44979c5a197bec1f33ff69](https://rinkeby.etherscan.io/address/0x36b93f45be850658fe44979c5a197bec1f33ff69)
 
 ABI's can be found at Etherscan.
